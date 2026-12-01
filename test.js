@@ -113,6 +113,7 @@ describe('is not a number', function() {
     '',
     '',
     '3a',
+    '1e309',
     'abc',
     'false',
     'null',
